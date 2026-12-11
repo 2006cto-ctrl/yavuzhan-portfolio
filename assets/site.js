@@ -1,4 +1,4 @@
-const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag": ["3D", "3D"], "cover": "environment-02", "subtitle": ["Scenes, objects and experiments in form.", "Mekânlar, objeler ve form denemeleri."], "description": ["Studies in atmosphere, light and form.", "Atmosfer, ışık ve form üzerine çalışmalar."], "images": ["environment-01", "environment-02", "environment-03", "environment-04", "environment-05", "environment-06", "props-01", "rifle", "props-02", "props-03", "props-04", "materials-01", "materials-02", "materials-03", "character-01", "character-02"], "captions": [["Cabin in the trees", "Ağaçların arasındaki ev"], ["House by the water", "Su kenarındaki ev"], ["Neon alley", "Neon sokak"], ["Rock and terrain study", "Kaya ve arazi çalışması"], ["Coffee and light", "Kahve ve ışık"], ["Light and contrast study", "Işık ve kontrast çalışması"], ["Textured weapon study", "Dokulu silah çalışması"], ["Rifle study", "Rifle çalışması"], ["Building kit", "Yapı koleksiyonu"], ["Motorcycle form study", "Motosiklet form çalışması"], ["Weapon modeling study", "Silah modelleme çalışması"], ["Blade material study", "Kılıç materyal çalışması"], ["Wood and metal study", "Ahşap ve metal çalışması"], ["Sword presentation", "Kılıç sunumu"], ["Stylized character study", "Stilize karakter çalışması"], ["Character sculpt study", "Karakter heykel çalışması"]], "themes": ["woodland", "forest", "neon", "terrain", "ember", "mono", "plum", "mono", "ember", "mono", "plum", "mono", "ember", "red", "sage", "sage"], "models": {"environment-06": {"src": "assets/models/contrast-katana.glb", "theta": 90, "phi": 75, "bytes": 1238752}, "environment-05": {"src": "assets/models/coffee-lamp.glb", "theta": 0, "phi": 75, "bytes": 247828}, "props-01": {"src": "assets/models/textured-revolver.glb", "theta": 180, "phi": 75, "bytes": 2556112}, "materials-01": {"src": "assets/models/katana-original.glb", "theta": 90, "phi": 75, "bytes": 9072184}, "rifle": {"src": "assets/models/rifle.glb", "theta": 80, "phi": 82, "bytes": 11658960, "exposure": 0.65}}, "renders": {"materials-01": {"render": "assets/images/materials-01.webp", "fullRender": "images/renders/materials-01-render.png", "renderBackdrop": ["#31353a", "#32373b"], "clay": "assets/images/materials-01-clay.webp", "fullClay": "images/renders/materials-01-clay.png", "clayBackdrop": ["#32363b", "#32373b"], "presentation": "studio"}, "props-01": {"render": "assets/images/props-01.webp", "fullRender": "images/renders/props-01-render.png", "renderBackdrop": ["#26282c", "#bbbcbd"], "clay": "assets/images/props-01-clay.webp", "fullClay": "images/renders/props-01-clay.png", "clayBackdrop": ["#5d5e63", "#e4e5e5"], "presentation": "studio"}, "environment-05": {"render": "assets/images/environment-05.webp", "fullRender": "images/renders/environment-05-render.png", "renderBackdrop": ["#000000", "#2a1c1a"], "clay": "assets/images/environment-05-clay.webp", "fullClay": "images/renders/environment-05-clay.png", "clayBackdrop": ["#abafb0", "#a9acaf"], "presentation": "scene"}, "environment-06": {"render": "assets/images/environment-06.webp", "fullRender": "images/renders/environment-06-render.png", "renderBackdrop": ["#000000", "#000000"], "clay": "assets/images/environment-06-clay.webp", "fullClay": "images/renders/environment-06-clay.png", "clayBackdrop": ["#97979d", "#aaabad"], "presentation": "scene"}, "environment-01": {"render": "assets/images/environment-01.webp", "fullRender": "images/renders/environment-01-render.png", "renderBackdrop": ["#191c19", "#4e4729"], "clay": "assets/images/environment-01-clay.webp", "fullClay": "images/renders/environment-01-clay.png", "clayBackdrop": ["#44484c", "#adafb1"], "presentation": "scene"}, "props-02": {"render": "assets/images/props-02.webp", "fullRender": "images/renders/props-02-render.png", "renderBackdrop": ["#5e6368", "#a2a6a8"], "clay": "assets/images/props-02-clay.webp", "fullClay": "images/renders/props-02-clay.png", "clayBackdrop": ["#b4b6b8", "#d7d8d9"], "presentation": "studio"}, "rifle": {"presentation": "studio", "transparent": true, "render": "assets/images/rifle.webp", "fullRender": "images/renders/rifle-render.png", "renderBackdrop": ["#22292e", "#22292e"], "clay": "assets/images/rifle-clay.webp", "fullClay": "images/renders/rifle-clay.png", "clayBackdrop": ["#22292e", "#22292e"]}}}, {"id": "twod", "category": "2d", "title": ["2D", "2D"], "subtitle": ["Posters, collages and visual compositions.", "Afişler, kolajlar ve görsel kompozisyonlar."], "tag": ["2D", "2D"], "cover": "2d-01", "images": ["2d-01", "2d-02", "2d-03", "2d-04"], "captions": [["Spider-Man poster study", "Spider-Man afiş çalışması"], ["Character collage", "Karakter kolajı"], ["Zero Two poster study", "Zero Two afiş çalışması"], ["Monster visual study", "Monster görsel çalışması"]], "description": ["Posters, collages and visual compositions.", "Afişler, kolajlar ve görsel kompozisyonlar."], "themes": ["red", "red", "rose", "sage"]}];
+const PROJECTS = [{"id":"three","category":"3d","title":["3D","3D"],"tag":["3D","3D"],"cover":"props-01","subtitle":["Scenes, objects and light.","Mekânlar, objeler ve ışık."],"description":["Studies in atmosphere, light and form.","Atmosfer, ışık ve form üzerine çalışmalar."],"images":["ring","cup-mascot","guitar","trex","jet","props-01","rifle","materials-01","environment-01","camp","street","environment-03"],"captions":[["Ring and map","Yüzük ve harita"],["Coffee cup mascot","Kahve fincanı maskotu"],["Electric guitar","Elektro gitar"],["T-Rex","T-Rex"],["Starscream jet","Starscream jeti"],["Textured weapon study","Dokulu silah çalışması"],["Rifle study","Tüfek çalışması"],["Blade material study","Kılıç materyal çalışması"],["Carriage in the trees","Ağaçların arasındaki vagon"],["Forest camp","Orman kampı"],["Back alley at night","Gece arka sokak"],["Neon alley","Neon sokak"]],"themes":["ember","plum","neon","ember","neon","plum","mono","mono","woodland","ember","mono","neon"],"models":{"props-01":{"src":"assets/models/textured-revolver.glb","theta":180,"phi":75},"materials-01":{"src":"assets/models/katana-original.glb","theta":90,"phi":75},"rifle":{"src":"assets/models/rifle.glb","theta":80,"phi":82,"exposure":0.65},"trex":{"src":"assets/models/trex.glb","theta":54,"phi":80},"guitar":{"src":"assets/models/guitar.glb","theta":0,"phi":85},"ring":{"src":"assets/models/ring.glb","theta":0,"phi":66},"cup-mascot":{"src":"assets/models/cup-mascot.glb","theta":20,"phi":82},"jet":{"src":"assets/models/jet.glb","theta":-32,"phi":66}},"renders":{"materials-01":{"render":"assets/images/materials-01.webp","fullRender":"images/materials-01.webp","renderBackdrop":["#31353a","#32373b"],"clay":"assets/images/materials-01-clay.webp","fullClay":"images/materials-01-clay.webp","clayBackdrop":["#32363b","#32373b"],"presentation":"studio"},"props-01":{"render":"assets/images/props-01.webp","fullRender":"images/props-01.webp","renderBackdrop":["#282b2f","#b3b6ba"],"clay":"assets/images/props-01-clay.webp","fullClay":"images/props-01-clay.webp","clayBackdrop":["#63666a","#e0e1e1"],"presentation":"studio"},"environment-01":{"render":"assets/images/environment-01.webp","fullRender":"images/environment-01.webp","renderBackdrop":["#191c19","#4e4729"],"clay":"assets/images/environment-01-clay.webp","fullClay":"images/environment-01-clay.webp","clayBackdrop":["#44484c","#adafb1"],"presentation":"scene"},"rifle":{"presentation":"studio","transparent":true,"render":"assets/images/rifle.webp","fullRender":"images/rifle.webp","renderBackdrop":["#22292e","#22292e"],"clay":"assets/images/rifle-clay.webp","fullClay":"images/rifle-clay.webp","clayBackdrop":["#22292e","#22292e"]},"trex":{"render":"assets/images/trex.webp","fullRender":"images/trex.webp","renderBackdrop":["#3d342d","#756c66"],"clay":"assets/images/trex-clay.webp","fullClay":"images/trex-clay.webp","clayBackdrop":["#9da0a2","#c5c7c8"],"presentation":"responsive"},"guitar":{"render":"assets/images/guitar.webp","fullRender":"images/guitar.webp","renderBackdrop":["#342957","#2e2027"],"clay":"assets/images/guitar-clay.webp","fullClay":"images/guitar-clay.webp","clayBackdrop":["#3b3d40","#777a7c"],"presentation":"scene"},"ring":{"render":"assets/images/ring.webp","fullRender":"images/ring.webp","renderBackdrop":["#432512","#391805"],"clay":"assets/images/ring-clay.webp","fullClay":"images/ring-clay.webp","clayBackdrop":["#a4a6a9","#a2a5a8"],"presentation":"responsive"},"cup-mascot":{"render":"assets/images/cup-mascot.webp","fullRender":"images/cup-mascot.webp","renderBackdrop":["#543f34","#5f483d"],"clay":"assets/images/cup-mascot-clay.webp","fullClay":"images/cup-mascot-clay.webp","clayBackdrop":["#9fa2a4","#a7aaac"],"presentation":"responsive"},"jet":{"render":"assets/images/jet.webp","fullRender":"images/jet.webp","renderBackdrop":["#b4a5b8","#605781"],"clay":"assets/images/jet-clay.webp","fullClay":"images/jet-clay.webp","clayBackdrop":["#96999e","#96999e"],"presentation":"responsive"},"camp":{"render":"assets/images/camp.webp","fullRender":"images/camp.webp","renderBackdrop":["#26222f","#140805"],"clay":"assets/images/camp-clay.webp","fullClay":"images/camp-clay.webp","clayBackdrop":["#808388","#4c5053"],"presentation":"scene"},"street":{"render":"assets/images/street.webp","fullRender":"images/street.webp","renderBackdrop":["#2a3145","#383740"],"clay":"assets/images/street-clay.webp","fullClay":"images/street-clay.webp","clayBackdrop":["#8e9397","#9b9fa3"],"presentation":"scene"}},"details":{"environment-01":{"line":["An old carriage, reclaimed by the forest.","Ormanın sahiplendiği eski bir vagon."],"about":["An abandoned carriage stands on timber supports above a stream. Warm interior light separates it from the dark forest, while ivy ties the structure to its surroundings.","Terk edilmiş bir vagon, derenin üzerinde ahşap ayaklarda duruyor. Sıcak iç ışık onu karanlık ormandan ayırıyor; sarmaşıklar yapıyı çevresine bağlıyor."],"facts":[[["Tools","Araçlar"],["Blender, Cycles","Blender, Cycles"]],[["Geometry","Geometri"],["5.5M faces","5,5 milyon yüz"]],[["Materials","Materyal"],["40 materials","40 materyal"]]],"steps":[["wire",["Wireframe","Wireframe"],["Scene geometry and density.","Sahnenin geometrisi ve yoğunluğu."]],["clay",["Clay","Clay"],["Form and light without materials.","Materyalsiz form ve ışık kontrolü."]],["detail",["Material","Materyal"],["Worn metal, warm windows and ivy.","Yıpranmış metal, sıcak camlar ve sarmaşık."]],["render",["Final render","Son render"],["Finished lighting and composition.","Tamamlanan ışık ve kompozisyon."]]]},"environment-03":{"line":["Neon colour in a dark alley.","Karanlık sokakta neon renkler."],"about":["A dark alley lit mostly by its own neon graffiti. A small fire adds a warm point among the pink, green and blue lines.","Işığını büyük ölçüde kendi neon grafitilerinden alan karanlık bir sokak. Küçük bir ateş; pembe, yeşil ve mavi çizgilerin arasına sıcak bir nokta ekliyor."],"facts":[[["Tools","Araçlar"],["Blender","Blender"]],[["Type","Tür"],["Environment","Çevre sahnesi"]],[["Focus","Odak"],["Emissive light","Işıyan yüzeyler"]]],"steps":[["render",["Final render","Son render"],["The complete composition.","Kompozisyonun tamamı."]],["detail",["Detail","Detay"],["Neon lines and the wall surface.","Neon çizgiler ve duvar yüzeyi."]],["detail-2",["Detail","Detay"],["Fire as the warm focal point.","Sıcak odak noktası olarak ateş."]]]},"props-01":{"line":["Worn metal, wood and splashed paint.","Yıpranmış metal, ahşap ve boya."],"about":["A stylised revolver where the surface tells the story: scratched metal, copper bands, a woven cloth grip and bright paint splashed over old parts.","Hikâyesini yüzeyiyle anlatan stilize bir tabanca: çizik metal, bakır halkalar, dokuma bezle sarılı kabza ve eski parçalara sıçramış canlı boya."],"facts":[[["Tools","Araçlar"],["Blender, Cycles","Blender, Cycles"]],[["Geometry","Geometri"],["791K → 18,974 triangles","791 bin → 18.974 üçgen"]],[["Materials","Materyal"],["12 materials, 8 textures","12 materyal, 8 doku"]]],"steps":[["wire",["Wireframe","Wireframe"],["Low-poly mesh, full silhouette kept.","Silüeti koruyan low-poly ağ."]],["clay",["Clay","Clay"],["Form and light without materials.","Materyalsiz form ve ışık kontrolü."]],["detail",["Material","Materyal"],["Scratches, copper and paint.","Çizikler, bakır ve boya."]],["render",["Final render","Son render"],["Finished lighting and composition.","Tamamlanan ışık ve kompozisyon."]]]},"rifle":{"line":["Low-poly rifle with baked detail.","Bake detaylı low-poly tüfek."],"about":["A game-oriented rifle. A light mesh holds the silhouette, while baked normal, metallic and roughness maps carry the wear and the small surface detail.","Oyun odaklı bir tüfek. Hafif model silüeti koruyor; bake edilen normal, metalik ve pürüzlülük haritaları yıpranmayı ve küçük yüzey detaylarını taşıyor."],"facts":[[["Tools","Araçlar"],["Blender, Cycles","Blender, Cycles"]],[["Geometry","Geometri"],["20,108 triangles","20.108 üçgen"]],[["Textures","Doku"],["2K PBR set","2K PBR seti"]]],"steps":[["wire",["Wireframe","Wireframe"],["Low-poly mesh, full silhouette.","Low-poly ağ ve tüm silüet."]],["clay",["Clay","Clay"],["Form and light without materials.","Materyalsiz form ve ışık kontrolü."]],["detail",["Material","Materyal"],["Worn edges from baked maps.","Bake haritalarından yıpranmış kenarlar."]],["render",["Final render","Son render"],["Finished lighting and composition.","Tamamlanan ışık ve kompozisyon."]]]},"materials-01":{"line":["Wrapped handle, worn metal, separate sheath.","Sargılı kabza, yıpranmış metal, ayrı kın."],"about":["A katana and its sheath, studied as a set of surfaces. The fabric wrap, guard, blade and sheath each use their own material.","Katana ve kını, bir yüzey çalışması olarak ele alındı. Kumaş sargı, tsuba, namlu ve kın kendi materyalini kullanıyor."],"facts":[[["Tools","Araçlar"],["Blender, Cycles","Blender, Cycles"]],[["Geometry","Geometri"],["238K → 16,886 triangles","238 bin → 16.886 üçgen"]],[["Materials","Materyal"],["13 materials, PBR textures","13 materyal, PBR dokular"]]],"steps":[["wire",["Wireframe","Wireframe"],["Low-poly wrap, guard, blade and sheath.","Low-poly sargı, tsuba, namlu ve kın."]],["clay",["Clay","Clay"],["Form and light without materials.","Materyalsiz form ve ışık kontrolü."]],["detail",["Material","Materyal"],["Fabric wrap and worn metal.","Kumaş sargı ve yıpranmış metal."]],["render",["Final render","Son render"],["Finished lighting and composition.","Tamamlanan ışık ve kompozisyon."]]]},"trex":{"line":["A stylised predator caught mid-roar.","Kükrerken yakalanmış stilize bir avcı."],"about":["A sculpted dinosaur with an oversized head and a strong silhouette. Scaled skin, soft belly tones and dark spikes separate the parts without breaking the form.","Büyük kafası ve güçlü silüetiyle heykel gibi işlenmiş bir dinozor. Pullu deri, açık karın tonu ve koyu dikenler formu bozmadan parçaları ayırıyor."],"facts":[[["Tools","Araçlar"],["Blender, Cycles","Blender, Cycles"]],[["Geometry","Geometri"],["137K → 40,238 triangles","137 bin → 40.238 üçgen"]],[["Textures","Doku"],["2K colour and normal","2K renk ve normal"]]],"steps":[["wire",["Wireframe","Wireframe"],["Surface flow along body and tail.","Gövde ve kuyruk boyunca yüzey akışı."]],["clay",["Clay","Clay"],["Form and light without materials.","Materyalsiz form ve ışık kontrolü."]],["detail",["Material","Materyal"],["Scaled skin, teeth and expressive eyes.","Pullu deri, dişler ve anlamlı gözler."]],["render",["Final render","Son render"],["Finished lighting and composition.","Tamamlanan ışık ve kompozisyon."]]]},"guitar":{"line":["A red guitar waiting before the show.","Konser öncesinde bekleyen kırmızı bir gitar."],"about":["An electric guitar leaning on a flight case, lit by the club’s neon sign. The flamed red body, strings and metal parts catch the pink and blue light.","Sahne kasasına yaslanmış, kulübün neon tabelasıyla aydınlanan bir elektro gitar. Alev desenli kırmızı gövde, teller ve metal parçalar pembe ve mavi ışığı yakalıyor."],"facts":[[["Tools","Araçlar"],["Blender, Cycles","Blender, Cycles"]],[["Geometry","Geometri"],["117K → 31,770 triangles","117 bin → 31.770 üçgen"]],[["Focus","Odak"],["Lacquer, metal, neon light","Cila, metal, neon ışık"]]],"steps":[["wire",["Wireframe","Wireframe"],["Body, strings and case geometry.","Gövde, tel ve kasa geometrisi."]],["clay",["Clay","Clay"],["Form and light without materials.","Materyalsiz form ve ışık kontrolü."]],["detail",["Material","Materyal"],["Flamed lacquer, pickups and bridge.","Alev desenli cila, manyetikler ve köprü."]],["render",["Final render","Son render"],["Finished lighting and composition.","Tamamlanan ışık ve kompozisyon."]]]},"ring":{"line":["Glowing script on a gold ring.","Altın yüzükte ışıyan yazı."],"about":["A fan study inspired by The Lord of the Rings. The ring rests on an embossed map while its inscription becomes a light source of its own.","Yüzüklerin Efendisi’nden esinlenen bir hayran çalışması. Yüzük kabartmalı bir haritanın üzerinde duruyor; yazısı sahnenin ışık kaynaklarından birine dönüşüyor."],"facts":[[["Tools","Araçlar"],["Blender, Cycles","Blender, Cycles"]],[["Geometry","Geometri"],["10,752 triangles","10.752 üçgen"]],[["Focus","Odak"],["Gold, emissive script","Altın, ışıyan yazı"]]],"steps":[["wire",["Wireframe","Wireframe"],["Even rings along the curved band.","Kavisli bant boyunca düzenli halkalar."]],["clay",["Clay","Clay"],["Form and light without materials.","Materyalsiz form ve ışık kontrolü."]],["detail",["Material","Materyal"],["Polished gold and glowing script.","Parlak altın ve ışıyan yazı."]],["render",["Final render","Son render"],["Finished lighting and composition.","Tamamlanan ışık ve kompozisyon."]]]},"cup-mascot":{"line":["A small traveller with a coffee head.","Kahve kafalı küçük bir gezgin."],"about":["A character built around a steaming coffee cup. The scarf, coat and boots give it a traveller’s attitude, while dark outlines keep the drawing-like look.","Dumanı tüten bir kahve fincanından doğan karakter. Atkı, palto ve botlar ona gezgin havası veriyor; koyu konturlar çizim hissini koruyor."],"facts":[[["Tools","Araçlar"],["Blender, Cycles","Blender, Cycles"]],[["Geometry","Geometri"],["About 20K triangles","Yaklaşık 20 bin üçgen"]],[["Style","Stil"],["Toon shading, rigged","Toon gölgeleme, rigli"]]],"steps":[["wire",["Wireframe","Wireframe"],["Mesh prepared for posing.","Poz vermeye hazır ağ yapısı."]],["clay",["Clay","Clay"],["Form and light without materials.","Materyalsiz form ve ışık kontrolü."]],["detail",["Material","Materyal"],["Painted shading and dark outline.","Boyanmış gölgeler ve koyu kontur."]],["render",["Final render","Son render"],["Finished lighting and composition.","Tamamlanan ışık ve kompozisyon."]]]},"jet":{"line":["A patterned jet in a violet sky.","Mor gökyüzünde desenli bir jet."],"about":["A fan study of Starscream in jet form. Smooth body surfaces carry the character’s angular markings, and the gold canopy stands out against the violet sky.","Starscream’in jet formuna ait bir hayran çalışması. Yumuşak gövde yüzeyleri karakterin keskin desenlerini taşıyor; altın kanopi mor gökyüzünde öne çıkıyor."],"facts":[[["Tools","Araçlar"],["Blender, Cycles","Blender, Cycles"]],[["Geometry","Geometri"],["134K → 33,488 triangles","134 bin → 33.488 üçgen"]],[["Materials","Materyal"],["4 materials","4 materyal"]]],"steps":[["wire",["Wireframe","Wireframe"],["Surface flow from nose to wings.","Burundan kanatlara yüzey akışı."]],["clay",["Clay","Clay"],["Form and light without materials.","Materyalsiz form ve ışık kontrolü."]],["detail",["Material","Materyal"],["Markings and gold canopy.","Desenler ve altın kanopi."]],["render",["Final render","Son render"],["Finished lighting and composition.","Tamamlanan ışık ve kompozisyon."]]]},"camp":{"line":["One campfire holds back the night.","Tek bir kamp ateşi geceyi geri itiyor."],"about":["A tent, a few logs and a small fire in a forest clearing. Warm light stays close to the ground while the trees and the starry sky fade into the dark.","Orman açıklığında bir çadır, birkaç kütük ve küçük bir ateş. Sıcak ışık yere yakın kalırken ağaçlar ve yıldızlı gökyüzü karanlığa karışıyor."],"facts":[[["Tools","Araçlar"],["Blender, Cycles","Blender, Cycles"]],[["Type","Tür"],["Environment","Çevre sahnesi"]],[["Focus","Odak"],["Firelight, dense forest","Ateş ışığı, yoğun orman"]]],"steps":[["wire",["Wireframe","Wireframe"],["Tent and props inside the forest.","Ormanın içindeki çadır ve objeler."]],["clay",["Clay","Clay"],["Form and light without materials.","Materyalsiz form ve ışık kontrolü."]],["detail",["Material","Materyal"],["Fire, bark and worn cans.","Ateş, ağaç kabuğu ve eski konserveler."]],["render",["Final render","Son render"],["Finished lighting and composition.","Tamamlanan ışık ve kompozisyon."]]]},"street":{"line":["A forgotten corner under one lamp.","Tek lambanın altında unutulmuş bir köşe."],"about":["A small back alley told through its objects: a hydrant, old tyres, a skip and scattered boxes. Peeling plaster, worn brick and wet ground catch the lamp and cold moonlight.","Küçük bir arka sokağı objeleri anlatıyor: yangın musluğu, eski lastikler, çöp konteyneri ve kutular. Dökülen sıva, yıpranmış tuğla ve ıslak zemin sıcak lambayla soğuk ay ışığını yakalıyor."],"facts":[[["Tools","Araçlar"],["Blender, Cycles","Blender, Cycles"]],[["Geometry","Geometri"],["324K triangles, 118 objects","324 bin üçgen, 118 obje"]],[["Materials","Materyal"],["34 materials","34 materyal"]]],"steps":[["wire",["Wireframe","Wireframe"],["Every brick is its own piece.","Her tuğla ayrı bir parça."]],["clay",["Clay","Clay"],["Form and light without materials.","Materyalsiz form ve ışık kontrolü."]],["detail",["Material","Materyal"],["Worn brick, rusted metal and wet asphalt.","Yıpranmış tuğla, paslı metal ve ıslak asfalt."]],["render",["Final render","Son render"],["Finished lighting and composition.","Tamamlanan ışık ve kompozisyon."]]]}}}];
 (() => {
   'use strict';
   const root = document.documentElement;
@@ -12,6 +12,10 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
   const collectionPanel = document.getElementById('collection-panel');
   const collectionStage = document.getElementById('collection-stage');
   const collectionBack = document.getElementById('collection-back');
+  const detailsPanel = document.getElementById('details-panel');
+  const detailsOpen = document.getElementById('details-open');
+  const detailsClose = document.getElementById('details-close');
+  let detailsMode = false;
   let collectionMode = false;
   let collectionEntry = false;
   let collectionDrag = null;
@@ -30,30 +34,21 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
   let wheelFocus = null;
   let cameraReset = 0;
   const languageButtons = [...document.querySelectorAll('.languages button')];
-  const filterButtons = [...document.querySelectorAll('.filters [data-filter]')];
-  const projects = [...document.querySelectorAll('.project')];
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const hero = document.querySelector('.hero-canvas');
   const heroFrame = document.querySelector('.hero-image-frame');
   const heroImage = document.querySelector('.hero-image');
   const sceneButtons = [...document.querySelectorAll('[data-scene]')];
-  const featuredIndex = stem => PROJECTS.find(project => project.id === 'three').images.indexOf(stem);
-  const heroScenes = [
-    {project:'three',index:featuredIndex('environment-02'),title:['House by the water','Su kenarındaki ev'],kind:'environment'},
-    {project:'three',index:featuredIndex('environment-03'),title:['Into the night','Geceye doğru'],kind:'environment'},
-    {project:'three',index:featuredIndex('props-01'),title:['A study in detail','Bir detay çalışması'],kind:'object'}
-  ];
+  const heroScenes = ['street','props-01','camp'].map(stem => ({project:'three',stem,image:stem === 'props-01' ? 'props-01-hero' : stem,index:PROJECTS.find(project => project.id === 'three').images.indexOf(stem)}));
   const palettes = {
-    forest:{bg:'#162b30',surface:'#213b40',raised:'#35545a',text:'#eef3ed',muted:'#aebfbe',line:'#3e575b',accent:'#c6aa86'},
+    coffee:{bg:'#211916',surface:'#30241f',raised:'#4b382f',text:'#f3eee7',muted:'#c9b9ab',line:'#5f4a3f',accent:'#dba76c'},
     woodland:{bg:'#172b2c',surface:'#263d39',raised:'#416253',text:'#eef3ed',muted:'#bcc9bc',line:'#5e7569',accent:'#c6b18f'},
     neon:{bg:'#211d35',surface:'#302841',raised:'#493a61',text:'#eef3ed',muted:'#beb0cd',line:'#5b4869',accent:'#c6abc6'},
     terrain:{bg:'#292e21',surface:'#3c422e',raised:'#505940',text:'#eef3ed',muted:'#c1c5aa',line:'#5e654b',accent:'#c2c6a5'},
     ember:{bg:'#352624',surface:'#4a3330',raised:'#70483d',text:'#eef3ed',muted:'#d2b8a5',line:'#76534a',accent:'#c6ad95'},
     mono:{bg:'#22292e',surface:'#354048',raised:'#4a5860',text:'#eef3ed',muted:'#bbcbd0',line:'#607178',accent:'#bac7cd'},
     plum:{bg:'#2e232d',surface:'#45303f',raised:'#604259',text:'#eef3ed',muted:'#cbb7c4',line:'#755367',accent:'#c6a8bd'},
-    red:{bg:'#341d24',surface:'#4d2b34',raised:'#74434a',text:'#eef3ed',muted:'#d9b5b6',line:'#88535f',accent:'#c6a49c'},
-    rose:{bg:'#30232b',surface:'#45303f',raised:'#624456',text:'#eef3ed',muted:'#cbb7c4',line:'#755367',accent:'#c6a6b3'},
-    sage:{bg:'#1e302b',surface:'#2c4239',raised:'#456353',text:'#eef3ed',muted:'#bdcdc5',line:'#59756a',accent:'#aac3b5'}
+    red:{bg:'#341d24',surface:'#4d2b34',raised:'#74434a',text:'#eef3ed',muted:'#d9b5b6',line:'#88535f',accent:'#c6a49c'}
   };
   let homeScene = 0;
   let heroRevision = 0;
@@ -62,13 +57,10 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
   let language = 'en';
   let currentProject = null;
   let currentIndex = 0;
-  let activeFilter = 'all';
   let opener = null;
   let renderedStem = '';
   let imageRevision = 0;
   let closing = false;
-  let filterRunning = false;
-  let requestedFilter = 'all';
   const effects = new WeakMap();
   const ease = 'cubic-bezier(.22,1,.36,1)';
   const blendEase = 'cubic-bezier(.4,0,.2,1)';
@@ -77,9 +69,9 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
   const text = pair => pair[language === 'tr' ? 1 : 0];
 
   function sceneProject() { return PROJECTS.find(project => project.id === heroScenes[homeScene].project); }
-  function homeTheme() { return 'forest'; }
+  function homeTheme() { return 'coffee'; }
   function applyTheme(name) {
-    const palette = palettes[name] || palettes.forest;
+    const palette = palettes[name] || palettes.coffee;
     root.dataset.theme = name;
     root.style.colorScheme = palette.scheme || 'dark';
     Object.entries(palette).forEach(([key,value]) => { if (key !== 'scheme') root.style.setProperty(`--${key}`,value); });
@@ -89,13 +81,13 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
     const scene = heroScenes[homeScene];
     const project = sceneProject();
     heroImage.alt = text(project.captions[scene.index]);
-    document.getElementById('hero-scene-title').textContent = text(scene.title);
+    document.getElementById('hero-scene-title').textContent = text(project.captions[scene.index]);
     document.getElementById('hero-counter').textContent = `${String(homeScene+1).padStart(2,'0')} / 03`;
     document.querySelector('.hero-scenes').setAttribute('aria-label', text(['Featured projects','Öne çıkan projeler']));
     const link = document.querySelector('.hero-feature');
-    link.href = `images/${project.images[scene.index]}.jpg`;
+    link.href = `images/${project.images[scene.index]}.webp`;
     link.dataset.project = project.id;
-    link.dataset.index = String(scene.index);
+    link.dataset.stem = scene.stem;
   }
   async function loadArtwork(src) {
     const candidate = new Image();
@@ -107,13 +99,13 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
     const revision = ++heroRevision;
     const scene = heroScenes[index];
     const project = PROJECTS.find(entry => entry.id === scene.project);
-    const candidate = await loadArtwork(`assets/images/${project.images[scene.index]}.webp`);
+    const candidate = await loadArtwork(`assets/images/${scene.image}.webp`);
     if (!candidate || revision !== heroRevision || index === homeScene) return;
     const outgoing = freezeFrame(heroImage);
     heroEntrance?.cancel();
     heroImage.style.transform = '';
     homeScene = index;
-    root.dataset.heroKind = scene.kind;
+    root.dataset.hero = scene.stem;
     sceneButtons.forEach(button => button.setAttribute('aria-pressed',String(Number(button.dataset.scene) === index)));
     heroImage.src = candidate.src;
     updateHeroText();
@@ -137,47 +129,102 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
     return play(element,[{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'translateY(0)'}],{duration:360,delay});
   }
 
-  function positionFilter() {
-    const selected = filterButtons.find(button => button.getAttribute('aria-pressed') === 'true');
-    if (!selected) return;
-    const group = document.querySelector('.filters');
-    group.style.setProperty('--filter-x', `${selected.offsetLeft}px`);
-    group.style.setProperty('--filter-width', `${selected.offsetWidth}px`);
-  }
-
-  function updateCount() {
-    const count = projects.filter(project => !project.hidden).length;
-    document.querySelector('.collection-count').textContent = language === 'tr' ? `${count} koleksiyon` : `${count} ${count === 1 ? 'collection' : 'collections'}`;
-  }
-
   function setLanguage(next) {
     language = next === 'tr' ? 'tr' : 'en';
     root.dataset.language = language;
     root.lang = language;
     languageButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.language === language)));
     updateHeroText();
-    document.querySelector('.about-portrait img').alt = text(['A house among trees with warm interior lighting', 'Ağaçlar arasında, sıcak iç aydınlatmalı bir ev']);
+    document.querySelector('.about-portrait img').alt = text(['An overgrown carriage on timber supports with warm interior lighting', 'Ahşap ayaklar üzerinde, sıcak iç aydınlatmalı sarmaşıklı bir vagon']);
     renderVariants.setAttribute('aria-label',text(['Artwork view','Çalışma görünümü']));
-    PROJECTS.forEach(project => {
-      const coverImage = document.querySelector(`.${project.id}-card .project-art img`);
-      if (coverImage) coverImage.alt = text(project.captions[project.images.indexOf(project.cover)]);
+    document.querySelectorAll('.project-open[data-stem]').forEach(card => {
+      const project = PROJECTS.find(entry => entry.id === card.dataset.project);
+      card.querySelector('.project-art img').alt = text(project.captions[project.images.indexOf(card.dataset.stem)]);
     });
     const labels = { 'dialog-close': ['Close project','Projeyi kapat'], 'image-prev': ['Previous image','Önceki görsel'], 'image-next': ['Next image','Sonraki görsel'], 'collection-prev':['Previous artwork','Önceki çalışma'], 'collection-next':['Next artwork','Sonraki çalışma'] };
     Object.entries(labels).forEach(([id, pair]) => document.getElementById(id).setAttribute('aria-label', text(pair)));
-    document.querySelector('.filters').setAttribute('aria-label', language === 'tr' ? 'Projeleri filtrele' : 'Filter projects');
     document.querySelector('nav').setAttribute('aria-label', language === 'tr' ? 'Ana gezinme' : 'Main navigation');
     document.querySelector('.brand').setAttribute('aria-label', language === 'tr' ? 'Yavuzhan Önder — ana sayfa' : 'Yavuzhan Önder — home');
-    if (currentProject) { updateProjectText(); if (collectionMode) updateCollection(); else renderImage(false); }
-    updateCount();
-    positionFilter();
+    if (currentProject) { updateProjectText(); syncAddress(); if (collectionMode) updateCollection(); else renderImage(false); if (detailsMode) buildDetails(); }
     try { localStorage.setItem('portfolio-language', language); } catch (_) { /* Local storage may be unavailable when opened from disk. */ }
   }
 
   function updateProjectText() {
     document.getElementById('dialog-title').textContent = text(currentProject.captions[currentIndex]);
-    document.getElementById('dialog-description').textContent = text(currentProject.description);
+    document.getElementById('dialog-description').textContent = text(currentProject.details[currentProject.images[currentIndex]].line);
     document.getElementById('dialog-category').textContent = text(currentProject.tag);
   }
+
+  // Keeps the subject in view when a wide render is cropped to a card or a phone screen.
+  const phone = matchMedia('(max-width:767px)');
+  const touch = matchMedia('(hover:none)');
+  const focalPoints = {'environment-01':'50% 43%','materials-01':'50% 45%','guitar':'50% 55%','trex':'36% 50%','ring':'66% 50%','jet':'72% 50%','camp':'58% 50%','environment-03':'60% 50%','street':'30% 50%','cup-mascot':'64% 50%'};
+  const portraitSteps = {'environment-01':['wire','clay','render'],'materials-01':['clay','render'],'guitar':['wire','clay','render']};
+  // Process images load only when the visitor opens this view.
+  function buildDetails() {
+    const stem = currentProject.images[currentIndex];
+    const detail = currentProject.details[stem];
+    document.getElementById('details-title').textContent = text(currentProject.captions[currentIndex]);
+    document.getElementById('details-about').textContent = text(detail.about);
+    document.getElementById('details-facts').replaceChildren(...detail.facts.map(([name,value]) => {
+      const row = document.createElement('div');
+      const term = document.createElement('dt');
+      const description = document.createElement('dd');
+      term.textContent = text(name);
+      description.textContent = text(value);
+      row.append(term,description);
+      return row;
+    }));
+    const sources = {render:`assets/images/${stem}.webp`,clay:`assets/images/${stem}-clay.webp`};
+    document.getElementById('details-steps').replaceChildren(...detail.steps.map(([key,title,note],index) => {
+      const step = document.createElement('li');
+      const figure = document.createElement('figure');
+      const picture = document.createElement('img');
+      picture.src = sources[key] || `assets/images/process/${stem}-${key}.webp`;
+      picture.alt = `${text(currentProject.captions[currentIndex])} — ${text(title)}`;
+      picture.decoding = 'async';
+      picture.classList.toggle('is-portrait',portraitSteps[stem]?.includes(key) || false);
+      if (index) picture.loading = 'lazy';
+      const caption = document.createElement('figcaption');
+      const name = document.createElement('strong');
+      const line = document.createElement('span');
+      name.textContent = `${String(index + 1).padStart(2,'0')}  ${text(title)}`;
+      line.textContent = text(note);
+      caption.append(name,line);
+      figure.append(picture,caption);
+      step.append(figure);
+      return step;
+    }));
+  }
+  function showDetails() {
+    if (!currentProject || collectionMode || closing || detailsMode) return;
+    if (renderedStem) currentIndex = currentProject.images.indexOf(renderedStem);
+    if (modelMode) { leaveModel(); updateModelControls(); }
+    detailsMode = true;
+    buildDetails();
+    detailsPanel.hidden = false;
+    detailsPanel.scrollTop = 0;
+    dialog.classList.add('is-details');
+    dialog.setAttribute('aria-labelledby','details-title');
+    dialog.setAttribute('aria-describedby','details-about');
+    detailsClose.focus({preventScroll:true});
+    play(detailsPanel,[{opacity:0},{opacity:1}],{duration:480});
+  }
+  function hideDetails(restoreFocus = true) {
+    if (!detailsMode) return;
+    detailsMode = false;
+    effects.get(detailsPanel)?.cancel();
+    detailsPanel.hidden = true;
+    document.getElementById('details-steps').replaceChildren();
+    dialog.classList.remove('is-details');
+    dialog.setAttribute('aria-labelledby','dialog-title');
+    dialog.setAttribute('aria-describedby','dialog-description');
+    if (!restoreFocus) return;
+    detailsOpen.focus({preventScroll:true});
+    play(image.parentElement,[{opacity:0},{opacity:1}],{duration:320,easing:blendEase});
+  }
+  detailsOpen.addEventListener('click',showDetails);
+  detailsClose.addEventListener('click',() => hideDetails());
 
   function collectionStep() {
     const selected = collectionStage.children[currentIndex];
@@ -243,6 +290,7 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
       artworkFrame.className = 'collection-artwork';
       const artwork = document.createElement('img');
       artwork.src = `assets/images/${stem}-thumb.webp`;
+      artwork.style.objectPosition = focalPoints[stem] || '50% 50%';
       artwork.alt = '';
       artwork.draggable = false;
       artwork.width = 600;
@@ -282,6 +330,7 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
     if (focusInCollection || focused.disabled) collectionStage.children[currentIndex]?.focus({preventScroll:true});
   }
   function showCollection(animate = true) {
+    hideDetails(false);
     cancelCollectionWheel();
     imageRevision++;
     leaveModel();
@@ -298,7 +347,7 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
     collectionStage.classList.remove('is-dragging');
     updateCollection();
     collectionStage.children[currentIndex]?.focus({preventScroll:true});
-    if (animate) play(collectionPanel,[{opacity:0},{opacity:1}],{duration:480});
+    if (animate) { syncAddress(); play(collectionPanel,[{opacity:0},{opacity:1}],{duration:480}); }
   }
   function inspectCollection() {
     if (!collectionMode || closing) return;
@@ -310,6 +359,7 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
     dialog.setAttribute('aria-labelledby','dialog-title');
     dialog.setAttribute('aria-describedby','dialog-description');
     updateProjectText();
+    syncAddress();
     renderImage(false);
     collectionBack.focus({preventScroll:true});
     play(image.parentElement,[{opacity:0},{opacity:1}],{duration:480});
@@ -598,7 +648,7 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
   }
   function showModelStatus(message) { modelStatus.textContent = text(message); }
   function modelReadyMessage() {
-    showModelStatus(activeModel?.note || ['Drag to rotate · Scroll to zoom at the cursor','Sürükle: döndür · İmlecin olduğu yere yakınlaş: scroll']);
+    showModelStatus(activeModel?.note || (touch.matches ? ['Drag to rotate · Pinch to zoom','Sürükle: döndür · İki parmak: zoom'] : ['Drag to rotate · Scroll to zoom at the cursor','Sürükle: döndür · İmlecin olduğu yere yakınlaş: scroll']));
   }
   function loadModelModule() {
     if (!modelModule) modelModule = new Promise((resolve,reject) => {
@@ -717,10 +767,12 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
     renderedStem = stem;
     renderedVariant = variant;
     root.dataset.renderVariant = variant;
-    dialog.classList.toggle('is-studio-render',variants?.presentation === 'studio');
+    // Responsive works fill wide screens but show the whole object on phones.
+    const studio = variants?.presentation === 'studio' || (variants?.presentation === 'responsive' && phone.matches);
+    dialog.classList.toggle('is-studio-render',studio);
     dialog.classList.toggle('is-transparent-render',Boolean(variants?.transparent));
-    image.classList.toggle('studio-artwork',variants?.presentation === 'studio');
-    image.style.setProperty('--studio-edge-y',stem === 'props-02' ? '12%' : '4%');
+    image.classList.toggle('studio-artwork',studio);
+    image.style.setProperty('--studio-edge-y','4%');
     const backdrop = variants?.[variant+'Backdrop'];
     if (backdrop) {
       dialog.style.setProperty('--artwork-top',backdrop[0]);
@@ -733,15 +785,14 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
     document.getElementById('original-label').textContent = text(['View full artwork','Görselin tamamını gör']);
     applyTheme(project.themes[index]);
     image.src = candidate.src;
-    const focalPoints = {'environment-01':'50% 43%','2d-01':'50% 42%','2d-03':'50% 34%','materials-01':'50% 45%','character-02':'50% 38%'};
-    image.style.objectPosition = variants?.presentation === 'studio' ? '50% 50%' : focalPoints[stem] || '50% 50%';
+    image.style.objectPosition = studio ? '50% 50%' : focalPoints[stem] || '50% 50%';
     image.alt = caption;
     document.getElementById('image-caption').textContent = caption;
     document.getElementById('image-counter').textContent = `${String(currentIndex + 1).padStart(2, '0')} / ${String(currentProject.images.length).padStart(2, '0')}`;
-    document.getElementById('original-image').href = variants?.[variant === 'clay' ? 'fullClay' : 'fullRender'] || `images/${stem}.jpg`;
+    document.getElementById('original-image').href = variants?.[variant === 'clay' ? 'fullClay' : 'fullRender'] || `images/${stem}.webp`;
     image.hidden = modelMode && modelLoaded;
     image.style.opacity = '';
-    if (variants?.presentation === 'studio' && !variants.transparent) prepareStudioBackdrop(candidate);
+    if (studio && !variants.transparent) prepareStudioBackdrop(candidate);
     else { studioBackdrop = null; dialog.style.removeProperty('--artwork-background'); }
     if (changing) transitionScene(image,outgoing);
     // Load only the next image instead of eagerly loading every gallery.
@@ -751,7 +802,52 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
     }
   }
 
-  function openProject(id, index, trigger) {
+  // Each work has its own address (#/trex); the collection is #/all.
+  const pageTitle = document.title;
+  let ownsHistoryEntry = false;
+  let ignoreNextPop = false;
+  function syncAddress() {
+    const stem = collectionMode ? 'all' : currentProject.images[currentIndex];
+    const address = `#/${stem}`;
+    if (location.hash !== address) try {
+      // One entry per visit to the viewer, so the browser's back button leaves it in one press.
+      if (ownsHistoryEntry || location.hash.startsWith('#/')) history.replaceState(null,'',address);
+      else { history.pushState(null,'',address); ownsHistoryEntry = true; }
+    } catch (_) { /* Addresses cannot be changed in some embedded previews. */ }
+    // After the address, so the previous history entry keeps its own title.
+    document.title = collectionMode ? pageTitle : `${text(currentProject.captions[currentIndex])} — Yavuzhan Önder`;
+  }
+  function clearAddress() {
+    document.title = pageTitle;
+    if (!location.hash.startsWith('#/')) { ownsHistoryEntry = false; return; }
+    if (ownsHistoryEntry) { ownsHistoryEntry = false; ignoreNextPop = true; history.back(); }
+    else try { history.replaceState(null,'',location.pathname + location.search); } catch (_) { /* See above. */ }
+  }
+  function openAddress() {
+    const name = location.hash.startsWith('#/') ? location.hash.slice(2) : '';
+    const project = PROJECTS.find(entry => name === 'all' || entry.images.includes(name));
+    if (!name || !project) { if (name) clearAddress(); return; }
+    if (!dialog.open) openProject(project.id,name === 'all' ? collectionStart : name,null,name === 'all');
+    else if (name !== 'all' && !closing) {
+      if (collectionMode) inspectCollection();
+      hideDetails(false);
+      currentIndex = project.images.indexOf(name);
+      renderImage(true);
+    }
+  }
+  window.addEventListener('popstate', () => {
+    if (ignoreNextPop) { ignoreNextPop = false; document.title = pageTitle; return; }
+    if (location.hash.startsWith('#/')) { openAddress(); return; }
+    if (!dialog.open || closing) return;
+    // Back first leaves the open layer, exactly like Escape.
+    ownsHistoryEntry = false;
+    const layered = detailsMode || (collectionEntry && !collectionMode);
+    stepBack();
+    if (layered) syncAddress();
+  });
+
+  const collectionStart = 'trex';
+  function openProject(id, stem, trigger, asCollection = false) {
     const project = PROJECTS.find(entry => entry.id === id);
     if (!project || !dialog.showModal) return false;
     leaveModel();
@@ -759,9 +855,9 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
     root.dataset.project = project.id;
     closing = false;
     dialog.classList.remove('is-closing');
-    currentIndex = Math.max(0, Math.min(Number(index) || 0, project.images.length - 1));
+    currentIndex = Math.max(0, project.images.indexOf(stem));
     opener = trigger;
-    collectionEntry = trigger?.classList.contains('project-open') || false;
+    collectionEntry = asCollection;
     collectionMode = false;
     collectionPanel.hidden = true;
     collectionBack.hidden = true;
@@ -778,6 +874,7 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
     if (collectionEntry) { buildCollection(); showCollection(false); }
     else renderImage(false);
     document.body.classList.add('dialog-open');
+    syncAddress();
     if (!collectionEntry) document.getElementById('dialog-close').focus({ preventScroll: true });
     // A full-screen modal has a different crop from its collection card; use the kit's opacity fallback.
     play(dialog,[{opacity:0},{opacity:1}],{duration:480});
@@ -800,17 +897,30 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
   function moveImage(direction) {
     if (!currentProject || closing) return;
     currentIndex = (currentIndex + direction + currentProject.images.length) % currentProject.images.length;
+    syncAddress();
     renderImage(true, direction);
   }
 
   document.querySelectorAll('[data-project]').forEach(link => {
     link.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      if (openProject(link.dataset.project, link.dataset.index, link)) event.preventDefault();
+      const all = link.dataset.view === 'collection';
+      if (openProject(link.dataset.project, all ? collectionStart : link.dataset.stem, link, all)) event.preventDefault();
     });
   });
   document.getElementById('dialog-close').addEventListener('click', closeProject);
-  dialog.addEventListener('cancel', event => { event.preventDefault(); if (collectionEntry && !collectionMode) showCollection(); else closeProject(); });
+  function stepBack() {
+    if (detailsMode) hideDetails();
+    else if (collectionEntry && !collectionMode) showCollection();
+    else closeProject();
+  }
+  dialog.addEventListener('cancel', event => { event.preventDefault(); stepBack(); });
+  // Browsers may force-close a dialog on consecutive Escape presses; handle the key first.
+  dialog.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    event.preventDefault();
+    if (!event.repeat) stepBack();
+  });
   document.getElementById('image-prev').addEventListener('click', () => moveImage(-1));
   document.getElementById('image-next').addEventListener('click', () => moveImage(1));
   let swipeStart = null;
@@ -832,6 +942,7 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
     if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) closeProject();
   });
   dialog.addEventListener('close', () => {
+    hideDetails(false);
     cancelCollectionWheel();
     document.body.classList.remove('dialog-open');
     imageRevision++;
@@ -846,6 +957,7 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
     collectionStage.replaceChildren();
     dialog.classList.remove('is-collection');
     currentProject = null;
+    clearAddress();
     delete root.dataset.project;
     delete root.dataset.artwork;
     delete root.dataset.renderVariant;
@@ -857,7 +969,7 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
     if (opener?.isConnected) opener.focus({ preventScroll: true });
   });
   dialog.addEventListener('keydown', event => {
-    if (event.composedPath().includes(modelViewer)) return;
+    if (detailsMode || event.composedPath().includes(modelViewer)) return;
     if (collectionMode && (event.key === 'Home' || event.key === 'End')) {
       event.preventDefault();
       selectCollection(event.key === 'Home' ? 0 : currentProject.images.length - 1);
@@ -872,45 +984,11 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
   });
 
   languageButtons.forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.language)));
-  async function filterProjects() {
-    if (filterRunning) return;
-    filterRunning = true;
-    try {
-      while (activeFilter !== requestedFilter) {
-        let next = requestedFilter;
-        const visible = projects.filter(project => !project.hidden);
-        visible.forEach(project => effects.get(project)?.cancel());
-        const before = new Set(visible);
-        const leaving = visible.filter(project => next !== 'all' && project.dataset.category !== next);
-        filterButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === next)));
-        positionFilter();
-        await Promise.all(leaving.map(project => play(project, [{opacity:1,transform:'translateY(0)'},{opacity:0,transform:'translateY(-6px)'}], {duration:180,easing:'cubic-bezier(.4,0,1,1)'})));
-        next = requestedFilter;
-        filterButtons.forEach(button => button.setAttribute('aria-pressed',String(button.dataset.filter === next)));
-        positionFilter();
-        activeFilter = next;
-        document.querySelector('.project-grid').dataset.filter = next;
-        projects.forEach(project => { project.hidden = next !== 'all' && project.dataset.category !== next; });
-        updateCount();
-        const arriving = projects.filter(project => !project.hidden);
-        await Promise.all(arriving.map((project,index) => {
-          if (before.has(project)) {
-            return play(project,[{opacity:0},{opacity:1}],{duration:360});
-          }
-          return reveal(project,Math.min(index,2)*60);
-        }));
-      }
-    } finally { filterRunning = false; }
-  }
-  filterButtons.forEach(button => button.addEventListener('click', () => {
-    requestedFilter = button.dataset.filter;
-    projects.forEach(project => effects.get(project)?.cancel());
-    filterProjects();
-  }));
   applyTheme(homeTheme());
-  root.dataset.heroKind = 'environment';
+  root.dataset.hero = heroScenes[0].stem;
   sceneButtons.forEach(button => button.addEventListener('click', () => setHeroScene(Number(button.dataset.scene))));
   try { setLanguage(localStorage.getItem('portfolio-language') || 'en'); } catch (_) { setLanguage('en'); }
+  openAddress();
 
   const header = document.querySelector('.site-header');
   const portrait = document.querySelector('.about-portrait');
@@ -936,12 +1014,82 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
   }, { rootMargin: '-15% 0px -60% 0px' });
   ['top','work','about','contact'].forEach(id => sectionObserver.observe(document.getElementById(id)));
 
+  // Opening clip. Resolves once the page itself is on screen.
+  function playIntro() {
+    const intro = document.getElementById('intro');
+    window.introReady = true;
+    if (!root.classList.contains('has-intro')) { intro.remove(); return Promise.resolve(); }
+    const video = intro.querySelector('video');
+    const page = [...document.body.children].filter(element => element !== intro && !['SCRIPT','DIALOG'].includes(element.tagName));
+    page.forEach(element => { element.inert = true; });
+    return new Promise(resolve => {
+      let finished = false;
+      let timer = 0;
+      const onKey = event => { if (event.key === 'Escape') finish(false); };
+      function finish(complete) {
+        if (finished) return;
+        finished = true;
+        clearTimeout(timer);
+        video.pause();
+        document.removeEventListener('keydown',onKey);
+        document.removeEventListener('visibilitychange',start);
+        page.forEach(element => { element.inert = false; });
+        intro.style.cssText = 'position:fixed;inset:0;z-index:200;display:block;overflow:hidden;pointer-events:none';
+        intro.querySelector('.intro-skip').remove();
+        const frame = video.getBoundingClientRect();
+        root.classList.remove('has-intro');
+        if (complete) landLogo(frame);
+        intro.animate([{opacity:1},{opacity:0}],{duration:complete ? 800 : 320,easing:blendEase,fill:'forwards'}).finished.catch(() => {}).then(() => {
+          video.removeAttribute('src');
+          video.load();
+          intro.remove();
+        });
+        resolve();
+      }
+      // The neon cup in the last frame has the shape of the logo, so it shrinks into the logo's place.
+      function landLogo(frame) {
+        const mark = document.querySelector('.site-header .brand-mark');
+        const target = mark.getBoundingClientRect();
+        const size = frame.width * .4045;
+        const flight = document.createElement('div');
+        flight.className = 'intro-logo';
+        flight.setAttribute('aria-hidden','true');
+        flight.style.cssText = `left:${frame.left + frame.width * .2965}px;top:${frame.top + frame.height * .005}px;width:${size}px;height:${size}px`;
+        flight.append(mark.firstElementChild.cloneNode(true));
+        document.body.append(flight);
+        mark.style.visibility = 'hidden';
+        const from = flight.getBoundingClientRect();
+        const options = {duration:900,easing:'cubic-bezier(.6,0,.2,1)',fill:'forwards'};
+        flight.animate([{opacity:0},{opacity:1}],{duration:120});
+        flight.querySelector('g').animate([{strokeWidth:'1.1px'},{strokeWidth:'1.8px'}],options);
+        flight.animate([{transform:'none',filter:'drop-shadow(0 0 10px #ffc58acc)'},{transform:`translate(${target.left - from.left}px,${target.top - from.top}px) scale(${target.width / size})`,filter:'drop-shadow(0 0 0 #ffc58a00)'}],options).finished.catch(() => {}).then(() => {
+          mark.style.visibility = '';
+          flight.remove();
+        });
+      }
+      // Muted clips do not start in a background tab, so the clock begins when the page is seen.
+      function start() {
+        if (document.hidden || finished || timer) return;
+        timer = setTimeout(() => finish(false),3000);
+        video.play().catch(() => finish(false));
+      }
+      video.addEventListener('playing', () => { clearTimeout(timer); timer = setTimeout(() => finish(false),8000); }, {once:true});
+      video.addEventListener('ended', () => finish(true));
+      video.addEventListener('error', () => finish(false));
+      intro.querySelector('.intro-skip').addEventListener('click', () => finish(false));
+      document.addEventListener('keydown',onKey);
+      document.addEventListener('visibilitychange',start);
+      start();
+    });
+  }
+  const introDone = playIntro();
+
   // Wait for real font metrics, then reveal at most three text groups.
-  fontsReady.then(() => {
+  Promise.all([fontsReady,introDone]).then(() => {
     if (heroRevision || dialog.open) return;
     [document.querySelector('.hero-content h1'),document.querySelector('.hero-content>p'),document.querySelector('.hero-selection')].forEach((element,index) => reveal(element,index*60));
   });
-  heroImage.decode().catch(() => {}).then(() => {
+  Promise.all([heroImage.decode().catch(() => {}),introDone]).then(() => {
     if (reducedMotion.matches || heroRevision || visitedHeroScenes.has(homeScene)) return;
     visitedHeroScenes.add(homeScene);
     heroEntrance = heroImage.animate([{transform:'scale(1)'},{transform:'scale(1.03)'}],{duration:8000,easing:'cubic-bezier(.45,0,.55,1)',fill:'forwards'});
@@ -956,8 +1104,7 @@ const PROJECTS = [{"id": "three", "category": "3d", "title": ["3D", "3D"], "tag"
   }, {threshold:.12});
   document.querySelectorAll('.project-art,.section-intro h2,.about-content h2,.contact-section h2,.about-details,.contact-bottom').forEach(element => revealObserver.observe(element));
 
-  window.addEventListener('resize', () => { positionFilter(); updateScroll(); }, {passive:true});
-  document.fonts?.ready.then(positionFilter);
+  window.addEventListener('resize', updateScroll, {passive:true});
   reducedMotion.addEventListener('change', () => {
     heroFrame.style.transform = '';
     portraitImage.style.transform = '';

@@ -4,18 +4,50 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="dark"/>
-  <meta name="theme-color" content="#162b30"/>
-  <meta name="description" content="Yavuzhan Önder — animation student creating stylized 3D environments, props and visual studies. Explore selected projects and get in touch."/>
-  <title>Yavuzhan Önder — 3D & Visual Design</title>
+  <meta name="theme-color" content="#211916"/>
+  <meta name="description" content="Yavuzhan Önder — animation student creating 3D environments and props. Explore selected projects and get in touch."/>
+  <title>Yavuzhan Önder — 3D Portfolio</title>
+  <link rel="canonical" href="https://2006cto-ctrl.github.io/yavuzhan-portfolio/"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:site_name" content="Yavuzhan Önder"/>
+  <meta property="og:title" content="Yavuzhan Önder — 3D Portfolio"/>
+  <meta property="og:description" content="3D environments, props and the process behind them."/>
+  <meta property="og:url" content="https://2006cto-ctrl.github.io/yavuzhan-portfolio/"/>
+  <meta property="og:image" content="https://2006cto-ctrl.github.io/yavuzhan-portfolio/assets/images/share.jpg"/>
+  <meta property="og:image:type" content="image/jpeg"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="A 3D back alley at night under a single lamp"/>
+  <meta property="og:locale" content="en_US"/>
+  <meta property="og:locale:alternate" content="tr_TR"/>
+  <meta name="twitter:card" content="summary_large_image"/>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Barlow+Condensed:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
-  <link rel="preload" href="assets/images/environment-02.webp" as="image"/>
-  <link rel="stylesheet" href="assets/site.css?v=1.2.7"/>
-  <script defer src="assets/site.js?v=1.2.7"></script>
+  <script>
+    // The intro plays when the home page itself is opened, not on reloads, back/forward or links to a section or work.
+    (function () {
+      var entry = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+      if (location.hash || (entry && entry.type !== 'navigate') || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+      if (navigator.connection && navigator.connection.saveData) return;
+      document.documentElement.classList.add('has-intro');
+      // If the site script never arrives, the page still opens.
+      setTimeout(function () { if (!window.introReady) document.documentElement.classList.remove('has-intro'); }, 6000);
+    })();
+  </script>
+  <link rel="preload" href="assets/images/street.webp" as="image"/>
+  <link rel="stylesheet" href="assets/site.css?v=1.8.0"/>
+  <script defer src="assets/site.js?v=1.8.0"></script>
 </head>
 <body>
+  <div class="intro" id="intro">
+    <video class="intro-video" muted playsinline preload="none" width="1920" height="792" aria-hidden="true" tabindex="-1" data-src="assets/video/intro.mp4"></video>
+    <button class="intro-skip" type="button"><span lang="en" class="en">Skip</span><span lang="tr" class="tr">Geç</span><span aria-hidden="true">→</span></button>
+  </div>
+  <script>
+    if (document.documentElement.classList.contains('has-intro')) (function (video) { video.src = video.dataset.src; video.preload = 'auto'; })(document.querySelector('.intro-video'));
+  </script>
   <a class="skip-link" href="#main"><span lang="en" class="en">Skip to content</span><span lang="tr" class="tr">İçeriğe geç</span></a>
   <header class="site-header">
     <nav class="shell navigation" aria-label="Main navigation">
@@ -27,41 +59,60 @@
   <main id="main">
     <section class="hero shell" id="top" aria-labelledby="hero-title">
       <div class="hero-canvas">
-        <div class="hero-image-frame"><img class="hero-image" src="assets/images/environment-02.webp" alt="A 3D house by a reflective pond, surrounded by trees and mountains" width="1600" height="900" fetchpriority="high"/></div>
+        <div class="hero-image-frame"><img class="hero-image" src="assets/images/street.webp" alt="Back alley at night" width="1920" height="1080" fetchpriority="high"/></div>
         <div class="hero-shade"></div>
         <div class="hero-top"><p><span lang="en" class="en">Animation student / Türkiye</span><span lang="tr" class="tr">Animasyon öğrencisi / Türkiye</span></p><p class="hero-edition">Portfolio — 2026</p></div>
-        <div class="hero-content"><h1 id="hero-title"><span lang="en" class="en"><span class="name-line"><span class="name-word">Shaping</span></span><span class="name-line"><span class="name-word">worlds</span></span></span><span lang="tr" class="tr"><span class="name-line"><span class="name-word">Yeni</span></span><span class="name-line"><span class="name-word">dünyalar</span></span></span></h1><p><span lang="en" class="en">3D, 2D & visual stories.</span><span lang="tr" class="tr">3D, 2D ve görsel hikâyeler.</span></p></div>
-        <div class="hero-selection"><p><span lang="en" class="en">Featured study</span><span lang="tr" class="tr">Öne çıkan çalışma</span> <span id="hero-counter">01 / 03</span></p><h2 id="hero-scene-title"><span lang="en" class="en">House by the water</span><span lang="tr" class="tr">Su kenarındaki ev</span></h2><a class="hero-feature" href="images/environment-02.jpg" data-project="three" data-index="1" aria-haspopup="dialog"><span><span lang="en" class="en">Explore the project</span><span lang="tr" class="tr">Projeyi keşfet</span></span><span class="feature-arrow" aria-hidden="true">↗</span></a></div>
+        <div class="hero-content"><h1 id="hero-title"><span lang="en" class="en"><span class="name-line"><span class="name-word">Shaping</span></span><span class="name-line"><span class="name-word">worlds</span></span></span><span lang="tr" class="tr"><span class="name-line"><span class="name-word">Yeni</span></span><span class="name-line"><span class="name-word">dünyalar</span></span></span></h1><p><span lang="en" class="en">3D worlds & visual stories.</span><span lang="tr" class="tr">3D dünyalar ve görsel hikâyeler.</span></p></div>
+        <div class="hero-selection"><p><span lang="en" class="en">Featured study</span><span lang="tr" class="tr">Öne çıkan çalışma</span> <span id="hero-counter">01 / 03</span></p><h2 id="hero-scene-title"><span lang="en" class="en">Back alley at night</span><span lang="tr" class="tr">Gece arka sokak</span></h2><a class="hero-feature" href="images/street.webp" data-project="three" data-stem="street" aria-haspopup="dialog"><span><span lang="en" class="en">Explore the project</span><span lang="tr" class="tr">Projeyi keşfet</span></span><span class="feature-arrow" aria-hidden="true">↗</span></a></div>
         <div class="hero-scenes" role="group" aria-label="Featured projects">
-          <button type="button" class="scene-button" data-scene="0" aria-pressed="true"><img src="assets/images/environment-02-thumb.webp" width="160" height="90" alt=""/><span><span lang="en" class="en">By the water</span><span lang="tr" class="tr">Su kenarı</span></span></button>
-          <button type="button" class="scene-button" data-scene="1" aria-pressed="false"><img src="assets/images/environment-03-thumb.webp" width="160" height="90" alt=""/><span><span lang="en" class="en">Into the night</span><span lang="tr" class="tr">Geceye doğru</span></span></button>
-          <button type="button" class="scene-button" data-scene="2" aria-pressed="false"><img src="assets/images/props-01-thumb.webp" width="160" height="90" alt=""/><span><span lang="en" class="en">In detail</span><span lang="tr" class="tr">Detaylara doğru</span></span></button>
+          <button type="button" class="scene-button" data-scene="0" aria-pressed="true"><img src="assets/images/street-thumb.webp" width="160" height="90" alt=""/><span><span lang="en" class="en">Back alley at night</span><span lang="tr" class="tr">Gece arka sokak</span></span></button>
+          <button type="button" class="scene-button" data-scene="1" aria-pressed="false"><img src="assets/images/props-01-hero-thumb.webp" width="160" height="90" alt=""/><span><span lang="en" class="en">Textured weapon study</span><span lang="tr" class="tr">Dokulu silah çalışması</span></span></button>
+          <button type="button" class="scene-button" data-scene="2" aria-pressed="false"><img src="assets/images/camp-thumb.webp" width="160" height="90" alt=""/><span><span lang="en" class="en">Forest camp</span><span lang="tr" class="tr">Orman kampı</span></span></button>
         </div>
       </div>
       <div class="hero-foot"><a href="#work"><span lang="en" class="en">Explore my work</span><span lang="tr" class="tr">Projelerimi keşfet</span><span class="down-arrow" aria-hidden="true">↓</span></a></div>
     </section>
     <section class="work-section shell" id="work" aria-labelledby="work-title">
-      <div class="section-intro"><div><p class="section-eyebrow"><span lang="en" class="en">A selection of my visual studies</span><span lang="tr" class="tr">Görsel çalışmalarımdan bir seçki</span></p><h2 id="work-title"><span lang="en" class="en">Selected work</span><span lang="tr" class="tr">Seçili projeler</span></h2></div><p class="section-note"><span lang="en" class="en">Two ways to explore.<br/>3D & 2D.</span><span lang="tr" class="tr">İki farklı bakış.<br/>3D & 2D.</span></p></div>
-      <div class="work-toolbar"><div class="filters" role="group" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true"><span lang="en" class="en">All work</span><span lang="tr" class="tr">Tüm projeler</span><span>02</span></button><button type="button" data-filter="3d" aria-pressed="false">3D<span>16</span></button><button type="button" data-filter="2d" aria-pressed="false">2D<span>04</span></button></div><p class="collection-count" aria-live="polite"><span lang="en" class="en">2 collections</span><span lang="tr" class="tr">2 koleksiyon</span></p></div>
-      <div class="project-grid"><article class="project three-card" data-category="3d">
-      <a class="project-open" href="images/environment-02.jpg" data-project="three" data-index="1" aria-haspopup="dialog">
-        <div class="project-art"><img src="assets/images/environment-02.webp" alt="House by the water" loading="lazy" width="960" height="640"/><span class="project-count">16 <span lang="en" class="en">works</span><span lang="tr" class="tr">çalışma</span></span><span class="project-arrow" aria-hidden="true">↗</span></div>
-        <div class="project-caption"><div><h3><span lang="en" class="en">3D</span><span lang="tr" class="tr">3D</span></h3><p class="project-subtitle"><span lang="en" class="en">Scenes, objects and experiments in form.</span><span lang="tr" class="tr">Mekânlar, objeler ve form denemeleri.</span></p></div></div>
+      <div class="section-intro"><div><p class="section-eyebrow"><span lang="en" class="en">A selection of my visual studies</span><span lang="tr" class="tr">Görsel çalışmalarımdan bir seçki</span></p><h2 id="work-title"><span lang="en" class="en">Selected work</span><span lang="tr" class="tr">Seçili projeler</span></h2></div><p class="section-note"><span lang="en" class="en">Finished renders and the process behind them.</span><span lang="tr" class="tr">Son renderlar ve arkasındaki süreç.</span></p></div>
+      <div class="project-grid"><article class="project is-wide">
+      <a class="project-open" href="images/trex.webp" data-project="three" data-stem="trex" aria-haspopup="dialog">
+        <div class="project-art" data-artwork="trex"><img src="assets/images/trex.webp" alt="T-Rex" loading="lazy" width="1920" height="1080"/><span class="project-arrow" aria-hidden="true">↗</span></div>
+        <div class="project-caption"><h3><span lang="en" class="en">T-Rex</span><span lang="tr" class="tr">T-Rex</span></h3><p class="project-subtitle"><span lang="en" class="en">A stylised predator caught mid-roar.</span><span lang="tr" class="tr">Kükrerken yakalanmış stilize bir avcı.</span></p></div>
       </a>
-    </article><article class="project twod-card" data-category="2d">
-      <a class="project-open" href="images/2d-01.jpg" data-project="twod" data-index="0" aria-haspopup="dialog">
-        <div class="project-art"><img src="assets/images/2d-01.webp" alt="Spider-Man poster study" loading="lazy" width="960" height="640"/><span class="project-count">4 <span lang="en" class="en">works</span><span lang="tr" class="tr">çalışma</span></span><span class="project-arrow" aria-hidden="true">↗</span></div>
-        <div class="project-caption"><div><h3><span lang="en" class="en">2D</span><span lang="tr" class="tr">2D</span></h3><p class="project-subtitle"><span lang="en" class="en">Posters, collages and visual compositions.</span><span lang="tr" class="tr">Afişler, kolajlar ve görsel kompozisyonlar.</span></p></div></div>
+    </article><article class="project is-tall">
+      <a class="project-open" href="images/guitar.webp" data-project="three" data-stem="guitar" aria-haspopup="dialog">
+        <div class="project-art" data-artwork="guitar"><img src="assets/images/guitar.webp" alt="Electric guitar" loading="lazy" width="1080" height="1920"/><span class="project-arrow" aria-hidden="true">↗</span></div>
+        <div class="project-caption"><h3><span lang="en" class="en">Electric guitar</span><span lang="tr" class="tr">Elektro gitar</span></h3><p class="project-subtitle"><span lang="en" class="en">A red guitar waiting before the show.</span><span lang="tr" class="tr">Konser öncesinde bekleyen kırmızı bir gitar.</span></p></div>
+      </a>
+    </article><article class="project is-tall">
+      <a class="project-open" href="images/cup-mascot.webp" data-project="three" data-stem="cup-mascot" aria-haspopup="dialog">
+        <div class="project-art" data-artwork="cup-mascot"><img src="assets/images/cup-mascot.webp" alt="Coffee cup mascot" loading="lazy" width="1920" height="1080"/><span class="project-arrow" aria-hidden="true">↗</span></div>
+        <div class="project-caption"><h3><span lang="en" class="en">Coffee cup mascot</span><span lang="tr" class="tr">Kahve fincanı maskotu</span></h3><p class="project-subtitle"><span lang="en" class="en">A small traveller with a coffee head.</span><span lang="tr" class="tr">Kahve kafalı küçük bir gezgin.</span></p></div>
+      </a>
+    </article><article class="project is-wide">
+      <a class="project-open" href="images/ring.webp" data-project="three" data-stem="ring" aria-haspopup="dialog">
+        <div class="project-art" data-artwork="ring"><img src="assets/images/ring.webp" alt="Ring and map" loading="lazy" width="1920" height="1080"/><span class="project-arrow" aria-hidden="true">↗</span></div>
+        <div class="project-caption"><h3><span lang="en" class="en">Ring and map</span><span lang="tr" class="tr">Yüzük ve harita</span></h3><p class="project-subtitle"><span lang="en" class="en">Glowing script on a gold ring.</span><span lang="tr" class="tr">Altın yüzükte ışıyan yazı.</span></p></div>
+      </a>
+    </article><article class="project is-wide">
+      <a class="project-open" href="images/jet.webp" data-project="three" data-stem="jet" aria-haspopup="dialog">
+        <div class="project-art" data-artwork="jet"><img src="assets/images/jet.webp" alt="Starscream jet" loading="lazy" width="1920" height="1080"/><span class="project-arrow" aria-hidden="true">↗</span></div>
+        <div class="project-caption"><h3><span lang="en" class="en">Starscream jet</span><span lang="tr" class="tr">Starscream jeti</span></h3><p class="project-subtitle"><span lang="en" class="en">A patterned jet in a violet sky.</span><span lang="tr" class="tr">Mor gökyüzünde desenli bir jet.</span></p></div>
+      </a>
+    </article><article class="project is-tall is-all">
+      <a class="project-open" href="images/rifle.webp" data-project="three" data-view="collection" aria-haspopup="dialog">
+        <div class="project-art"><img src="assets/images/materials-01-thumb.webp" alt="" loading="lazy" width="300" height="300"/><img src="assets/images/environment-01-thumb.webp" alt="" loading="lazy" width="300" height="300"/><img src="assets/images/rifle-thumb.webp" alt="" loading="lazy" width="300" height="300"/><img src="assets/images/environment-03-thumb.webp" alt="" loading="lazy" width="300" height="300"/><span class="project-arrow" aria-hidden="true">↗</span></div>
+        <div class="project-caption"><h3><span lang="en" class="en">See all work</span><span lang="tr" class="tr">Tümünü gör</span></h3><p class="project-subtitle"><span lang="en" class="en">12 works in one gallery.</span><span lang="tr" class="tr">12 çalışma tek galeride.</span></p></div>
       </a>
     </article></div>
     </section>
     <section class="about-section shell" id="about" aria-labelledby="about-title">
-      <div class="about-portrait"><img src="assets/images/environment-01.webp" alt="A wooden cabin with warm window lights in a dark forest" width="1080" height="1920" loading="lazy"/><p><span lang="en" class="en">Built in Blender.<br/>Shaped by curiosity.</span><span lang="tr" class="tr">Blender’da üretildi.<br/>Merakla şekillendi.</span></p></div>
-      <div class="about-content"><p class="section-eyebrow"><span lang="en" class="en">The person behind the work</span><span lang="tr" class="tr">Çalışmaların arkasındaki kişi</span></p><h2 id="about-title"><span lang="en" class="en">A little<br/>about me</span><span lang="tr" class="tr">Biraz<br/>benden</span><span class="title-period">.</span></h2><p class="about-lead"><span lang="en" class="en">I’m Yavuzhan, an animation student based in Türkiye. I create 3D environments, props and visual studies.</span><span lang="tr" class="tr">Ben Yavuzhan. Türkiye’de yaşayan bir animasyon öğrencisiyim. 3D çevreler, proplar ve görsel çalışmalar üretiyorum.</span></p><p class="about-body"><span lang="en" class="en">My work explores atmosphere, readable silhouettes and game-oriented design. I’m interested in how light, texture and composition turn a collection of shapes into something with a story.</span><span lang="tr" class="tr">Çalışmalarımda atmosfer, okunabilir silüetler ve oyun odaklı tasarıma odaklanıyorum. Işık, doku ve kompozisyonun bir formu hikâyesi olan bir şeye dönüştürmesi ilgimi çekiyor.</span></p><div class="about-details"><div><span><span lang="en" class="en">Tools I use</span><span lang="tr" class="tr">Kullandığım araçlar</span></span><strong>Blender & Photoshop</strong></div><div><span><span lang="en" class="en">Based in</span><span lang="tr" class="tr">Yaşadığım yer</span></span><strong>Türkiye</strong></div></div><div class="skills" id="skills"><h3><span lang="en" class="en">What I work with</span><span lang="tr" class="tr">Çalışma alanlarım</span></h3><ul><li><span lang="en" class="en">3D modeling</span><span lang="tr" class="tr">3D modelleme</span></li><li><span lang="en" class="en">Environment design</span><span lang="tr" class="tr">Çevre tasarımı</span></li><li><span lang="en" class="en">Prop design</span><span lang="tr" class="tr">Prop tasarımı</span></li><li><span lang="en" class="en">Texturing</span><span lang="tr" class="tr">Doku</span></li><li><span lang="en" class="en">Lighting</span><span lang="tr" class="tr">Işık</span></li><li><span lang="en" class="en">Composition</span><span lang="tr" class="tr">Kompozisyon</span></li><li><span lang="en" class="en">Graphic design</span><span lang="tr" class="tr">Grafik tasarım</span></li><li><span lang="en" class="en">Pencil drawing</span><span lang="tr" class="tr">Kara kalem</span></li></ul></div></div>
+      <div class="about-portrait"><img src="assets/images/environment-01.webp" alt="An overgrown carriage on timber supports with warm interior lighting" width="1080" height="1920" loading="lazy"/><p><span lang="en" class="en">Built in Blender.<br/>Shaped by curiosity.</span><span lang="tr" class="tr">Blender’da üretildi.<br/>Merakla şekillendi.</span></p></div>
+      <div class="about-content"><p class="section-eyebrow"><span lang="en" class="en">The person behind the work</span><span lang="tr" class="tr">Çalışmaların arkasındaki kişi</span></p><h2 id="about-title"><span lang="en" class="en">A little<br/>about me</span><span lang="tr" class="tr">Biraz<br/>benden</span><span class="title-period">.</span></h2><p class="about-lead"><span lang="en" class="en">I’m Yavuzhan, an animation student based in Türkiye. I create 3D environments and props.</span><span lang="tr" class="tr">Ben Yavuzhan. Türkiye’de yaşayan bir animasyon öğrencisiyim. 3D çevreler ve proplar üretiyorum.</span></p><p class="about-body"><span lang="en" class="en">My work explores atmosphere, readable silhouettes and game-oriented design. I’m interested in how light, texture and composition turn a collection of shapes into something with a story.</span><span lang="tr" class="tr">Çalışmalarımda atmosfer, okunabilir silüetler ve oyun odaklı tasarıma odaklanıyorum. Işık, doku ve kompozisyonun bir formu hikâyesi olan bir şeye dönüştürmesi ilgimi çekiyor.</span></p><div class="about-details"><div><span><span lang="en" class="en">Tools I use</span><span lang="tr" class="tr">Kullandığım araçlar</span></span><strong>Blender & Photoshop</strong></div><div><span><span lang="en" class="en">Based in</span><span lang="tr" class="tr">Yaşadığım yer</span></span><strong>Türkiye</strong></div></div><div class="skills" id="skills"><h3><span lang="en" class="en">What I work with</span><span lang="tr" class="tr">Çalışma alanlarım</span></h3><ul><li><span lang="en" class="en">3D modeling</span><span lang="tr" class="tr">3D modelleme</span></li><li><span lang="en" class="en">Environment design</span><span lang="tr" class="tr">Çevre tasarımı</span></li><li><span lang="en" class="en">Prop design</span><span lang="tr" class="tr">Prop tasarımı</span></li><li><span lang="en" class="en">Texturing</span><span lang="tr" class="tr">Doku</span></li><li><span lang="en" class="en">Lighting</span><span lang="tr" class="tr">Işık</span></li><li><span lang="en" class="en">Composition</span><span lang="tr" class="tr">Kompozisyon</span></li></ul></div></div>
     </section>
-    <section class="contact-section shell" id="contact" aria-labelledby="contact-title"><div class="contact-top"><p class="section-eyebrow"><span lang="en" class="en">Have a project in mind?</span><span lang="tr" class="tr">Aklında bir proje mi var?</span></p><span class="contact-orbit" aria-hidden="true">↗</span></div><h2 id="contact-title"><span lang="en" class="en">Let’s make<br/>something.</span><span lang="tr" class="tr">Birlikte<br/>üretelim.</span><span class="title-period">*</span></h2><div class="contact-bottom"><a class="email-link" href="mailto:2006cto@gmail.com">2006cto@gmail.com<span aria-hidden="true">↗</span></a><a class="social-link" href="https://www.instagram.com/yavuzhanonder" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a></div></section>
+    <section class="contact-section shell" id="contact" aria-labelledby="contact-title"><div class="contact-top"><p class="section-eyebrow"><span lang="en" class="en">Have a project in mind?</span><span lang="tr" class="tr">Aklında bir proje mi var?</span></p><a class="contact-orbit" href="mailto:2006cto@gmail.com"><span class="visually-hidden"><span lang="en" class="en">Send an email</span><span lang="tr" class="tr">E-posta gönder</span></span><span aria-hidden="true">↗</span></a></div><h2 id="contact-title"><span lang="en" class="en">Let’s make<br/>something.</span><span lang="tr" class="tr">Birlikte<br/>üretelim.</span><span class="title-period">*</span></h2><div class="contact-bottom"><a class="email-link" href="mailto:2006cto@gmail.com">2006cto@gmail.com<span aria-hidden="true">↗</span></a><a class="social-link" href="https://www.instagram.com/yavuzhanonder/" target="_blank" rel="me noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg>@yavuzhanonder<span class="visually-hidden"> Instagram</span><span aria-hidden="true">↗</span></a></div></section>
   </main>
-  <footer class="shell footer"><p>© 2026 Yavuzhan Önder</p><p><span lang="en" class="en">3D, 2D & a little curiosity.</span><span lang="tr" class="tr">3D, 2D & biraz merak.</span></p><a href="#top"><span lang="en" class="en">Back to top</span><span lang="tr" class="tr">Başa dön</span><span aria-hidden="true">↑</span></a></footer>
+  <footer class="shell footer"><p>© 2026 Yavuzhan Önder</p><p><span lang="en" class="en">3D & a little curiosity.</span><span lang="tr" class="tr">3D & biraz merak.</span></p><a href="#top"><span lang="en" class="en">Back to top</span><span lang="tr" class="tr">Başa dön</span><span aria-hidden="true">↑</span></a></footer>
   <dialog id="project-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
     <div class="dialog-inner">
       <div class="viewer-stage"><img id="viewer-image" alt=""/><model-viewer id="artwork-model" hidden alt="Interactive artwork model" camera-controls disable-pan disable-tap camera-orbit="0deg 55deg 85%" min-camera-orbit="-25deg 35deg 85%" max-camera-orbit="25deg 75deg 85%" field-of-view="30deg" environment-image="neutral" exposure="1.1" shadow-intensity="0" interaction-prompt="none" loading="eager" reveal="auto"></model-viewer><p id="model-status" class="model-status" hidden aria-live="polite"></p></div>
@@ -72,8 +123,12 @@
         <div id="collection-stage" class="collection-stage" role="group" aria-roledescription="carousel" aria-label="Artwork collection"></div>
         <div class="collection-footer"><div class="collection-selection"><p id="collection-counter"></p><h3 id="collection-name" aria-live="polite"></h3></div><div class="collection-navigation"><button id="collection-prev" class="viewer-arrow" type="button" aria-label="Previous artwork"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button><button id="collection-inspect" class="collection-inspect" type="button"><span lang="en" class="en">Explore artwork</span><span lang="tr" class="tr">Çalışmayı incele</span><span aria-hidden="true">↗</span></button><button id="collection-next" class="viewer-arrow" type="button" aria-label="Next artwork"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div><p class="collection-hint"><span lang="en" class="en">Scroll or drag to explore</span><span lang="tr" class="tr">Gezinmek için kaydır veya sürükle</span></p></div>
       </section>
-      <div class="dialog-heading"><p class="dialog-kicker" id="dialog-category"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><a id="original-image" target="_blank" rel="noopener"><span id="original-label"><span lang="en" class="en">View full artwork</span><span lang="tr" class="tr">Görselin tamamını gör</span></span><span aria-hidden="true">↗</span></a><button type="button" id="view-model" class="view-model" hidden></button></div>
+      <div class="dialog-heading"><p class="dialog-kicker" id="dialog-category"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><a id="original-image" target="_blank" rel="noopener"><span id="original-label"><span lang="en" class="en">View full artwork</span><span lang="tr" class="tr">Görselin tamamını gör</span></span><span aria-hidden="true">↗</span></a><div class="heading-actions"><button type="button" id="details-open" class="view-model"><span lang="en" class="en">Process & details</span><span lang="tr" class="tr">Süreç ve bilgiler</span></button><button type="button" id="view-model" class="view-model" hidden></button></div></div>
       <div class="viewer-caption"><p id="image-caption" aria-live="polite"></p><div id="render-variants" class="render-variants" role="group" aria-label="Artwork view" hidden><button type="button" data-render-variant="render" aria-pressed="true">Render</button><button type="button" data-render-variant="clay" aria-pressed="false">Clay</button></div><div class="scene-navigation"><span id="image-counter"></span><div class="gallery-controls"><button id="image-prev" class="viewer-arrow previous" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button><span class="gallery-divider" aria-hidden="true"></span><button id="image-next" class="viewer-arrow next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div></div></div>
+      <section id="details-panel" class="details-panel" hidden tabindex="-1">
+        <div class="details-info"><button type="button" id="details-close" class="details-close"><span aria-hidden="true">←</span><span lang="en" class="en">Back to artwork</span><span lang="tr" class="tr">Görsele dön</span></button><h2 id="details-title"></h2><p id="details-about"></p><dl id="details-facts"></dl></div>
+        <ol id="details-steps" class="details-steps"></ol>
+      </section>
       <p class="viewer-hint"><span lang="en" class="en">← → Explore the collection · Esc Return</span><span lang="tr" class="tr">← → Koleksiyonda gezin · Esc Geri dön</span></p>
     </div>
   </dialog>
