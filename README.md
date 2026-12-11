@@ -7,6 +7,7 @@
 - Her çalışmada “Süreç ve bilgiler” ekranı: kısa anlatım, araçlar ve teknik bilgiler
 - Kaynağı bulunan 11 çalışmada Wireframe, Clay, Materyal ve Son render aşamaları
 - Ana sayfa bağlantısıyla girişte şehir filminden 4 saniyelik, sessiz ve geçilebilen intro
+- Silah, tüfek ve kılıçta UV açılımı ve doku haritaları, maskotta UV açılımı
 - Ana sayfada öne çıkan sekiz iş, tamamı için yatay koleksiyon
 - Her çalışmanın kendi bağlantısı: `#/trex`, `#/guitar`; koleksiyon için `#/all`
 - Bağlantı paylaşımları için önizleme görseli
