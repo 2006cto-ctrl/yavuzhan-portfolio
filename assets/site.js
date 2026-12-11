@@ -1070,10 +1070,11 @@ const PROJECTS = [{"id":"three","category":"3d","title":["3D","3D"],"tag":["3D",
       // Muted clips do not start in a background tab, so the clock begins when the page is seen.
       function start() {
         if (document.hidden || finished || timer) return;
-        timer = setTimeout(() => finish(false),3000);
+        timer = setTimeout(() => finish(false),2500);
         video.play().catch(() => finish(false));
       }
-      video.addEventListener('playing', () => { clearTimeout(timer); timer = setTimeout(() => finish(false),8000); }, {once:true});
+      // A slow connection never holds the page: the clip may lose 1.5 seconds to buffering in total.
+      video.addEventListener('playing', () => { clearTimeout(timer); timer = setTimeout(() => finish(false),5400); }, {once:true});
       video.addEventListener('ended', () => finish(true));
       video.addEventListener('error', () => finish(false));
       intro.querySelector('.intro-skip').addEventListener('click', () => finish(false));
